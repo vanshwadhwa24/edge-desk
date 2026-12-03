@@ -1,0 +1,3 @@
+{ "name": "edge-desk", "version": "1.0.0", "private": true, "type": "module",
+  "scripts": { "dev": "wrangler dev", "deploy": "wrangler deploy", "test": "node --experimental-strip-types test/calc.test.ts" },
+  "devDependencies": { "wrangler": "^4", "typescript": "^5", "@cloudflare/workers-types": "^4" } }
